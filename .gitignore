@@ -1,0 +1,36 @@
+# Unity 场景与缓存
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+
+# 打包产物
+Build/
+Builds/
+*.apk
+*.aab
+*.unitypackage
+
+# 美术素材（模型 / 贴图 / 音频，体积约 2.6 GB，不入库，另行备份）
+Resources/
+
+# 工程文件（Unity 自动生成）
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
